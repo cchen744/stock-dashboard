@@ -1,11 +1,6 @@
 [
  {
   "ticker": "NVDA",
-  "date": "2026-10-30",
-  "close": 204.64
- },
- {
-  "ticker": "NVDA",
   "date": "2026-11-02",
   "close": 202.06
  },
@@ -105,9 +100,9 @@
   "close": 152.55
  },
  {
-  "ticker": "ANET",
-  "date": "2026-10-30",
-  "close": 168.86
+  "ticker": "NVDA",
+  "date": "2026-12-01",
+  "close": 156.88
  },
  {
   "ticker": "ANET",
@@ -210,9 +205,9 @@
   "close": 182.13
  },
  {
-  "ticker": "MU",
-  "date": "2026-10-30",
-  "close": 884.74
+  "ticker": "ANET",
+  "date": "2026-12-01",
+  "close": 192.9
  },
  {
   "ticker": "MU",
@@ -315,9 +310,9 @@
   "close": 690.46
  },
  {
-  "ticker": "GOOGL",
-  "date": "2026-10-30",
-  "close": 279.84
+  "ticker": "MU",
+  "date": "2026-12-01",
+  "close": 717.35
  },
  {
   "ticker": "GOOGL",
@@ -420,9 +415,9 @@
   "close": 295.16
  },
  {
-  "ticker": "AAON",
-  "date": "2026-10-30",
-  "close": 67.4
+  "ticker": "GOOGL",
+  "date": "2026-12-01",
+  "close": 301.01
  },
  {
   "ticker": "AAON",
@@ -525,9 +520,9 @@
   "close": 79.85
  },
  {
-  "ticker": "XOM",
-  "date": "2026-10-30",
-  "close": 187.25
+  "ticker": "AAON",
+  "date": "2026-12-01",
+  "close": 81.23
  },
  {
   "ticker": "XOM",
@@ -630,9 +625,9 @@
   "close": 161.5
  },
  {
-  "ticker": "GE",
-  "date": "2026-10-30",
-  "close": 301.8
+  "ticker": "XOM",
+  "date": "2026-12-01",
+  "close": 162.41
  },
  {
   "ticker": "GE",
@@ -735,9 +730,9 @@
   "close": 331.7
  },
  {
-  "ticker": "MS",
-  "date": "2026-10-30",
-  "close": 184.3
+  "ticker": "GE",
+  "date": "2026-12-01",
+  "close": 335.81
  },
  {
   "ticker": "MS",
@@ -840,9 +835,9 @@
   "close": 172.13
  },
  {
-  "ticker": "SANM",
-  "date": "2026-10-30",
-  "close": 165.57
+  "ticker": "MS",
+  "date": "2026-12-01",
+  "close": 175.88
  },
  {
   "ticker": "SANM",
@@ -945,9 +940,9 @@
   "close": 151.45
  },
  {
-  "ticker": "FORM",
-  "date": "2026-10-30",
-  "close": 87.53
+  "ticker": "SANM",
+  "date": "2026-12-01",
+  "close": 161.28
  },
  {
   "ticker": "FORM",
@@ -1050,9 +1045,9 @@
   "close": 80.57
  },
  {
-  "ticker": "VTI",
-  "date": "2026-10-30",
-  "close": 371.57
+  "ticker": "FORM",
+  "date": "2026-12-01",
+  "close": 82.6
  },
  {
   "ticker": "VTI",
@@ -1155,9 +1150,9 @@
   "close": 361.08
  },
  {
-  "ticker": "VT",
-  "date": "2026-10-30",
-  "close": 155.33
+  "ticker": "VTI",
+  "date": "2026-12-01",
+  "close": 364.35
  },
  {
   "ticker": "VT",
@@ -1258,5 +1253,10 @@
   "ticker": "VT",
   "date": "2026-11-30",
   "close": 150.92
+ },
+ {
+  "ticker": "VT",
+  "date": "2026-12-01",
+  "close": 152.26
  }
 ]
