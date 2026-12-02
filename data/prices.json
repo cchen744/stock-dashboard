@@ -102,7 +102,7 @@
  {
   "ticker": "NVDA",
   "date": "2026-12-02",
-  "close": 151.75
+  "close": 151.72
  },
  {
   "ticker": "ANET",
@@ -207,7 +207,7 @@
  {
   "ticker": "ANET",
   "date": "2026-12-02",
-  "close": 197.9
+  "close": 198.88
  },
  {
   "ticker": "MU",
@@ -312,7 +312,7 @@
  {
   "ticker": "MU",
   "date": "2026-12-02",
-  "close": 734.21
+  "close": 719.51
  },
  {
   "ticker": "GOOGL",
@@ -417,7 +417,7 @@
  {
   "ticker": "GOOGL",
   "date": "2026-12-02",
-  "close": 292.97
+  "close": 291.63
  },
  {
   "ticker": "AAON",
@@ -522,7 +522,7 @@
  {
   "ticker": "AAON",
   "date": "2026-12-02",
-  "close": 81.25
+  "close": 83.12
  },
  {
   "ticker": "XOM",
@@ -627,7 +627,7 @@
  {
   "ticker": "XOM",
   "date": "2026-12-02",
-  "close": 164.14
+  "close": 163.06
  },
  {
   "ticker": "GE",
@@ -732,7 +732,7 @@
  {
   "ticker": "GE",
   "date": "2026-12-02",
-  "close": 338.7
+  "close": 338.16
  },
  {
   "ticker": "MS",
@@ -837,7 +837,7 @@
  {
   "ticker": "MS",
   "date": "2026-12-02",
-  "close": 176.26
+  "close": 174.79
  },
  {
   "ticker": "SANM",
@@ -942,7 +942,7 @@
  {
   "ticker": "SANM",
   "date": "2026-12-02",
-  "close": 164.43
+  "close": 163.34
  },
  {
   "ticker": "FORM",
@@ -1047,7 +1047,7 @@
  {
   "ticker": "FORM",
   "date": "2026-12-02",
-  "close": 81.56
+  "close": 81.24
  },
  {
   "ticker": "VTI",
@@ -1152,7 +1152,7 @@
  {
   "ticker": "VTI",
   "date": "2026-12-02",
-  "close": 364.82
+  "close": 364.51
  },
  {
   "ticker": "VT",
@@ -1257,6 +1257,6 @@
  {
   "ticker": "VT",
   "date": "2026-12-02",
-  "close": 152.49
+  "close": 152.45
  }
 ]
