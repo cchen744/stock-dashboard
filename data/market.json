@@ -48,7 +48,7 @@
  },
  {
   "item": "10 年期美债",
-  "value": 5.0,
+  "value": 4.98,
   "unit": "%",
   "chg_pct": null,
   "note": "10 月曾短暂突破 5%",
@@ -65,10 +65,10 @@
  },
  {
   "item": "VIX",
-  "value": 21.83,
+  "value": 21.97,
   "unit": "",
   "chg_pct": null,
-  "note": "2026-12-08 收盘",
+  "note": "2026-12-09 收盘",
   "links": [
    {
     "t": "StockTitan：11/5 收盘",
