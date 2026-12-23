@@ -1,9 +1,9 @@
 [
  {
   "item": "纳斯达克综合",
-  "value": 24746,
+  "value": 25017,
   "unit": "点",
-  "chg_pct": -1.08,
+  "chg_pct": 0.52,
   "note": "较高点回撤超 10%，进入修正",
   "links": [
    {
@@ -18,9 +18,9 @@
  },
  {
   "item": "标普 500",
-  "value": 7318,
+  "value": 7349,
   "unit": "点",
-  "chg_pct": -0.42,
+  "chg_pct": 0.66,
   "note": "2025 年 4 月以来最差单日",
   "links": [
    {
@@ -35,9 +35,9 @@
  },
  {
   "item": "道琼斯",
-  "value": 49781,
+  "value": 49800,
   "unit": "点",
-  "chg_pct": -0.04,
+  "chg_pct": 0.45,
   "note": "",
   "links": [
    {
@@ -65,10 +65,10 @@
  },
  {
   "item": "VIX",
-  "value": 17.35,
+  "value": 17.0,
   "unit": "",
   "chg_pct": null,
-  "note": "2026-12-22 收盘",
+  "note": "2026-12-21 收盘",
   "links": [
    {
     "t": "StockTitan：11/5 收盘",
