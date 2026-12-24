@@ -106,11 +106,6 @@
  },
  {
   "ticker": "ANET",
-  "date": "2026-11-23",
-  "close": 178.31
- },
- {
-  "ticker": "ANET",
   "date": "2026-11-24",
   "close": 168.56
  },
@@ -208,6 +203,11 @@
   "ticker": "ANET",
   "date": "2026-12-22",
   "close": 226.3
+ },
+ {
+  "ticker": "ANET",
+  "date": "2026-12-23",
+  "close": 231.83
  },
  {
   "ticker": "MU",
